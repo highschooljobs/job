@@ -153,6 +153,7 @@ style = load_template("style.html")
 navigator = load_template("navigator.html")
 
 print("Content-type:text/html")
+print()
 print(style)
 print("  <body>")
 print('''
@@ -177,7 +178,7 @@ if dbg:
 # Replace the existing datalist section with this:
 
 print('''
-<div style="text-align: center; margin-top: 20px;">
+<div class="search-container">
   <label for="citySearch">Search City: </label>
   <input
     list="cities"
@@ -194,7 +195,7 @@ if citySelected:
 print('''
     onkeydown="handleKey(event)"
   />
-  <button onclick="useCurrentLocation()" title="Use Current Location"><i class="fas fa-location-crosshairs"></i></button>
+  <button class="location-btn" onclick="useCurrentLocation()" title="Use Current Location"><i class="fas fa-location-crosshairs"></i></button>
   <datalist id="cities">
     <!-- Options will be populated by JavaScript -->
   </datalist>

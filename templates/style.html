@@ -1,84 +1,188 @@
-Content-type:text/html
+<meta charset="UTF-8">
 
 <head>
-        <link rel="icon" href="/mangohub.png" type="image/png">
-       <title>MangoHub - Jobs for High School Teens</title>
-        <meta name="description" content="Find local jobs for high school students. MangoHub helps teens discover part-time work opportunities near them. Jobs for 16 year olds and 17 year olds in particular">
-        <meta name="keywords" content="teen jobs, high school jobs, part-time jobs, local jobs, student employment">
-        <meta name="author" content="MangoHub">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta property="og:title" content="MangoHub - Jobs for High School Teens">
-        <meta property="og:description" content="Find local jobs for high school students. Jobs for 16 year olds and 17 year olds. Jobs for teens.">
-        <meta property="og:image" content="https://mangohub.app/mangohub.png">
-        <meta property="og:url" content="https://mangohub.app/">
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-725428PR4P"></script>
-        <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-725428PR4P"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-725428PR4P');
+    </script>
+    <style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
 
-        gtag('config', 'G-725428PR4P');
-        </script>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <style>
-        table {
-        margin-top: 20px;
-        font-family: arial, sans-serif;
-        border-collapse: collapse;
-        width: 100%;
-        }
+main {
+  flex-grow: 1;
+  text-align: center;
+  padding: 20px;
+  background-color: #fafafa;
+}
 
-        body{
-        font-family: arial, sans-serif;
-        }
+p {
+  max-width: 800px;
+  margin: 20px auto;
+  font-size: 1.1em;
+}
 
-        select, input{
-        font-family: arial, sans-serif;
-        font-size: 110%;
-        }
-        td, th {
-          border: 1px solid #e0e0e0;
-          text-align: left;
-          padding: 12px 16px;
-          vertical-align: middle;
-        }
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 20px 0;
+}
 
-        td:nth-child(2) {
-          max-width: 300px;
-          word-wrap: break-word;
-        }
+.nav-bar {
+  background-color: #fff;
+  border-top: 3px solid #6ec6e0;
+  padding: 14px 0;
+}
 
-        tr:nth-child(even) {
-          background-color: #f9f9f9;
-        }
+.nav-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
 
-        tr:hover {
-          background-color: #f0f4ff;
-          transition: background-color 0.2s ease-in-out;
-        }
+.nav-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: #2c3e50;
+  padding: 8px 20px;
+  border-radius: 20px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
 
-        th {
-          background-color: #f2f2f2;
-          font-weight: bold;
-          color: #333;
-        }
+.nav-link:hover {
+  background-color: #eaf6fb;
+  color: #1a8cb5;
+}
 
-        table {
-        border-collapse: separate;
-        border-spacing: 0;
-        border-radius: 8px;
-        overflow: hidden;
-        }
+.nav-link.active {
+  background-color: #6ec6e0;
+  color: white;
+}
 
-        button i {
-        font-size: 20px;
-        }
-        button {
-        background: none;
-        border: none;
-        cursor: pointer;
-        }
+select {
+  font-family: Arial, sans-serif;
+  font-size: 1.1em;
+  margin: 10px;
+}
+
+table {
+  margin-top: 20px;
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #e0e0e0;
+  text-align: left;
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+td:nth-child(2) {
+  max-width: 300px;
+  word-wrap: break-word;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f0f4ff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  color: #333;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+button i {
+  font-size: 20px;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.search-container label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+#citySearch {
+  border: 2px solid #d0e8f0;
+  border-radius: 24px;
+  padding: 10px 18px;
+  font-size: 105%;
+  width: 260px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#citySearch:focus {
+  border-color: #6ec6e0;
+  box-shadow: 0 0 0 3px rgba(110, 198, 224, 0.2);
+}
+
+.location-btn {
+  background-color: #6ec6e0;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.location-btn:hover {
+  background-color: #4fb3d1;
+}
+
+.location-btn i {
+  font-size: 16px;
+}
+
+footer {
+  font-size: 0.8em;
+  color: #777;
+  text-align: center;
+  padding: 20px 10px;
+  background-color: #f0f0f0;
+}
         .header-background {
         background-image: url('https://mangohub.app/mangobackground.png');
         background-size: auto;
@@ -89,19 +193,16 @@ Content-type:text/html
         color: black;
         }
         .header-background h1, .header-background p {
-        margin: 0;
+        margin: 0 auto;
         padding: 0;
-        }       
-
-        @media only screen and (max-width: 1000px) {
-        /* Phone-specific styles here */
-        body {
-        font-size: 100%;
-        }
-        table {
-        font-size: 110%;
         }
 
-        </style>
-        </head>
 
+@media only screen and (max-width: 1000px) {
+  /* Phone-specific styles here */
+  body {
+    font-size: 250%;
+  }
+}
+</style>
+</head>
